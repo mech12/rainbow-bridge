@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1b2430" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>무지개 다리 너머 — LBA 스타일 웹게임</title>
+    <meta name="description" content="삶을 마친 골든 리트리버 보리가 무지개 다리의 일곱 빛깔을 되찾는 작은 3D 모험. 설치 없이 PC · 휴대폰 브라우저에서 바로 한다." />
+    <!-- 190단계: 주소를 나눌 때 보이는 그림 — 그림 주소는 전체 주소여야 한다 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="무지개 다리 너머" />
+    <meta property="og:description" content="삶을 마친 골든 리트리버 보리가 무지개 다리의 일곱 빛깔을 되찾는 작은 3D 모험" />
+    <meta property="og:url" content="https://mech12.github.io/rainbow-bridge/" />
+    <meta property="og:image" content="https://mech12.github.io/rainbow-bridge/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <style>#boot{z-index:50;color:#e8eef5;background:#1b2430;flex-direction:column;justify-content:center;align-items:center;gap:14px;font-family:system-ui,sans-serif;transition:opacity .4s;display:flex;position:fixed;inset:0}#boot b{color:#ffd479;letter-spacing:2px;font-size:34px}#boot span{color:#b8c4d2;font-size:14px}#boot i{border:4px solid #3a4a5e;border-top-color:#ffd479;border-radius:50%;width:46px;height:46px;animation:.9s linear infinite boot-spin}#boot.gone{opacity:0;pointer-events:none}@keyframes boot-spin{to{transform:rotate(360deg)}}</style>
+    <script type="module" crossorigin src="./assets/index-CbUH4vGd.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-DmMCSrB3.js">
+    <link rel="modulepreload" crossorigin href="./assets/vendor-BJF47x8a.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BgLvGNGr.css">
+  </head>
+  <body>
+    <div id="boot"><b>무지개 다리 너머</b><span class="bands" style="display:flex;gap:4px"><u style="width:26px;height:5px;border-radius:3px;background:#e8413c"></u><u style="width:26px;height:5px;border-radius:3px;background:#f28c28"></u><u style="width:26px;height:5px;border-radius:3px;background:#f5d33b"></u><u style="width:26px;height:5px;border-radius:3px;background:#4cba5a"></u><u style="width:26px;height:5px;border-radius:3px;background:#3d8ee0"></u><u style="width:26px;height:5px;border-radius:3px;background:#3f4fb0"></u><u style="width:26px;height:5px;border-radius:3px;background:#9050c8"></u></span><i></i><span>게임을 불러오는 중… (처음 한 번은 조금 걸려요)</span></div>
+    <div id="loadbar"></div>
+    <div id="hud">
+      <div class="title">무지개 다리 너머 · 1.0</div>
+      <div id="bars">
+        <div class="life"><span>생명</span><em><i></i></em><b></b></div>
+        <div class="magic"><span>마법</span><em><i></i></em><b></b></div>
+        <div class="rainbow" title="무지개 다리에 돌아온 빛깔"><span>다리</span><u></u><u></u><u></u><u></u><u></u><u></u><u></u><b></b></div>
+      </div>
+      <div id="goal"></div>
+      <div id="status"></div>
+      <div class="keyhint"><b>H</b> 조작 안내 &nbsp; <b>Esc</b> 메뉴 · 설정</div>
+      <div class="keys">
+        <b>↑ ↓</b> 앞 · 뒤 &nbsp; <b>← →</b> 회전 (탱크 조작)<br />
+        <b>1~4</b> 행동 모드 &nbsp; <b>Space</b> 모드별 행동 (일반: 말 걸기 · 살펴보기)<br />
+        <b>F</b> 테니스공 던지기 (마법 1 사용 · 모드마다 궤적이 다름)<br />
+        <b>R</b> 짖기 (둘레의 잿빛을 털어냄 · 멀리까지 들림) &nbsp; <b>G</b> 냄새 맡기 (가까운 물건 쪽으로 냄새 줄기 · 2장 뒤)<br />
+        <b>Q</b> · <b>E</b> 가방의 하트 물약 · 마법 물약 병 마시기 (물약 가게에서 산다)<br />
+        <b>C</b> 조작 방식 바꾸기 &nbsp; <b>Enter</b> 카메라 가운데로 &nbsp; <b>휠</b> 확대 · 축소<br />
+        <b>K</b> 저장 &nbsp; <b>L</b> 불러오기 &nbsp; <b>Esc</b> 메뉴 · 설정 &nbsp; <b>H</b> 이 안내 접기 &nbsp; <b>M</b> 소리 끄기 &nbsp; <b>B</b> 배경 음악 끄기 &nbsp; <b>V</b> 미니맵<br />
+        <b>게임패드</b> 스틱 이동 · A 행동 · X 공 · RT 짖기 · LT 냄새 · LB RB 모드 · Y 일반 모드 · B 카메라 · Start 메뉴
+      </div>
+    </div>
+    <div id="labels"></div>
+    <div id="marks"></div>
+    <canvas id="minimap" width="170" height="170"></canvas>
+    <div id="modes"></div>
+    <div id="toast"></div>
+    <div id="hint"></div>
+    <div id="dialog"></div>
+    <div id="place"></div>
+    <div id="fade"></div>
+    <div id="cut"></div>
+    <div id="title"></div>
+    <div id="menu"></div>
+    <div id="records"></div>
+    <div id="shop"></div>
+    <div id="perf"></div>
+    <div id="tip"></div>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1b2430" />
+    <title>이 게임은 — 무지개 다리 너머</title>
+    <meta name="description" content="무지개 다리 너머는 어떤 게임인지, 어떻게 하는지, 무엇으로 만들었는지" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <style>
+      /* 190단계: 소개 화면 — docs/기획/11의 밤하늘 남색 · 금빛. 게임과 따로 열리는 한 장이라 여기에 다 적는다 */
+      body { margin: 0; background: #1b2430; color: #e8eef5; font: 400 17px/1.75 system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif; word-break: keep-all; }
+      main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
+      img { display: block; width: 100%; height: auto; border-radius: 10px; }
+      h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+      h2 { margin: 44px 0 8px; font-size: 22px; font-weight: 700; color: #ffd479; }
+      p { margin: 10px 0; }
+      a { color: #ffd479; }
+      .play { display: inline-block; margin: 14px 0 4px; padding: 12px 26px; border-radius: 10px; background: #ffd479; color: #1b2430; font-weight: 800; font-size: 18px; text-decoration: none; }
+      .play:focus-visible, a:focus-visible { outline: 3px solid #e8eef5; outline-offset: 3px; }
+      .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 14px; margin: 18px 0 0; }
+      figure { margin: 0; }
+      figcaption { margin-top: 6px; font-size: 15px; line-height: 1.55; color: #b8c4d2; }
+      table { width: 100%; border-collapse: collapse; font-size: 16px; }
+      th, td { padding: 8px 10px 8px 0; border-bottom: 1px solid #33435a; text-align: left; vertical-align: top; }
+      th { width: 34%; font-weight: 700; }
+      li { margin: 6px 0; }
+      ul { padding-left: 1.2em; }
+      footer { margin-top: 48px; font-size: 14px; color: #9fb0c4; }
+      @media (max-width: 520px) { .shots { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>무지개 다리 너머</h1>
+      <img src="./share.jpg" width="1200" height="630" alt="일곱 빛깔이 돌아온 무지개 다리 앞에 보리와 친구들이 모여 있다" />
+      <p>골든 리트리버 보리는 긴 삶을 마치고 건너편 들판에서 눈을 뜬다. 아프던 뒷다리는 가볍고, 가족에게 가는 무지개 다리는 잿빛으로 바래 있다. 보리는 들판의 친구들을 하나씩 만나며 다리의 일곱 빛깔을 되찾는다.</p>
+      <p>적을 쓰러뜨리는 게임이 아니다. 잿빛에 물든 친구를 짖어서 깨워 돌려보낸다.</p>
+      <a class="play" href="./">게임 하러 가기</a>
+
+      <h2>이런 곳을 다닌다</h2>
+      <div class="shots">
+        <figure><img loading="lazy" src="./shots/harbor.jpg" width="960" height="540" alt="바닷가 마을" /><figcaption>바닷가 마을. 가게와 배가 있고, 하루가 흐르며 낮밤이 바뀐다.</figcaption></figure>
+        <figure><img loading="lazy" src="./shots/desert.jpg" width="960" height="540" alt="붉은 바위로 둘러싸인 사막" /><figcaption>사막. 자존심 센 사자 왕 라함이 있다.</figcaption></figure>
+        <figure><img loading="lazy" src="./shots/windhill.jpg" width="960" height="540" alt="풍차가 있는 바람 언덕" /><figcaption>바람 언덕. 종을 가락 순서대로 울리면 풍차가 돈다.</figcaption></figure>
+        <figure><img loading="lazy" src="./shots/snowmount.jpg" width="960" height="540" alt="눈 덮인 산" /><figcaption>눈 덮인 산. 아기 펭귄을 찾아 데려온다.</figcaption></figure>
+        <figure><img loading="lazy" src="./shots/island.jpg" width="960" height="540" alt="밤의 등대섬과 먼바다의 고래" /><figcaption>등대섬의 밤. 먼바다에 고래가 떠 있다.</figcaption></figure>
+        <figure><img loading="lazy" src="./shots/ashworks.jpg" width="960" height="540" alt="어두운 잿빛 공장" /><figcaption>잿빛 공장. 잊힌 기억 조각이 실려 간다.</figcaption></figure>
+      </div>
+      <p>친구들이 권하는 작은 놀이가 50가지 있다. 하지 않아도 이야기는 끝까지 갈 수 있다.</p>
+
+      <h2>하는 법</h2>
+      <table>
+        <tr><th>컴퓨터</th><td><b>↑ ↓</b> 걷기, <b>← →</b> 돌기, <b>Space</b> 말 걸기 · 행동, <b>R</b> 짖기, <b>F</b> 공 던지기. <b>C</b>를 누르면 누른 쪽으로 바로 걷는다. 게임패드도 된다.</td></tr>
+        <tr><th>휴대폰 · 태블릿</th><td>왼쪽 아래를 밀어 걷고 오른쪽 아래 버튼을 누른다. 행동 버튼을 길게 누르면 행동 모드 넷이 펼쳐진다.</td></tr>
+        <tr><th>어렵거나 글이 작을 때</th><td><b>Esc</b> 또는 ☰ 메뉴에서 난이도, 글자 크기, 움직임 줄이기를 바꾼다.</td></tr>
+      </table>
+
+      <h2>알아 두기</h2>
+      <ul>
+        <li>설치나 가입이 없다. 놀이 자료를 밖으로 보내지 않는다.</li>
+        <li>저장은 지금 쓰는 브라우저에만 남는다. 브라우저 자료를 지우기 전이나 기기를 바꿀 때는 메뉴에서 저장 파일을 내보낸다.</li>
+        <li>메뉴의 "오프라인 준비"가 끝나면 인터넷 없이도 열린다(약 25MB).</li>
+        <li>반려동물의 죽음 뒤 이야기를 다룬다. 무섭거나 잔인한 장면은 없다.</li>
+      </ul>
+
+      <h2>만든 재료</h2>
+      <ul>
+        <li>캐릭터의 몸과 동작: KayKit Adventurers — Kay Lousberg(<a href="https://kaylousberg.com/">kaylousberg.com</a>), CC0. 동물 모습은 Blender 스크립트로 직접 만들었다.</li>
+        <li>예비 로봇 모델: RobotExpressive — Tomás Laulhé(<a href="https://quaternius.com/">Quaternius</a>), Don McCurdy 수정, CC0.</li>
+        <li>그리기: <a href="https://threejs.org/">three.js</a>(MIT). 규칙 파일 읽기: <a href="https://eemeli.org/yaml/">yaml</a>(ISC). <a href="./licenses.txt">사용권 전문</a></li>
+        <li>음악과 소리: 소리 파일 없이 브라우저에서 바로 만들어 낸다.</li>
+        <li>글꼴: 기기에 있는 글꼴을 쓴다.</li>
+        <li>1990년대 게임 Little Big Adventure의 조작과 시점에서 영감을 얻었다. 원작의 코드 · 그림 · 이름은 쓰지 않았고, 원작 회사와 관계가 없다.</li>
+      </ul>
+      <footer>무지개 다리 너머 1.0 · 2026년 12월 · 떠나보낸 모든 친구들에게</footer>
+    </main>
+  </body>
+</html>
