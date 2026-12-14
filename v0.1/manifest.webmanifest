@@ -1,0 +1,13 @@
+{
+  "name": "무지개 다리 너머 — LBA 스타일 웹게임",
+  "short_name": "무지개 다리 너머",
+  "description": "삶을 마친 골든 리트리버 보리가 무지개 다리의 일곱 빛깔을 되찾는 작은 3D 모험",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#1b2430",
+  "theme_color": "#1b2430",
+  "icons": [{ "src": "icon-180.png", "sizes": "180x180", "type": "image/png" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 무지개 다리 너머 아이콘(79단계 — 이미지 디자인 방향): 밤하늘에 걸린 일곱 빛깔 다리 + 보리의 발자국 -->
+  <rect width="512" height="512" rx="96" fill="#1b2430"/>
+  <circle cx="96" cy="96" r="4" fill="#fff2b0" opacity="0.8"/>
+  <circle cx="420" cy="120" r="3" fill="#fff2b0" opacity="0.7"/>
+  <circle cx="372" cy="64" r="2.5" fill="#fff2b0" opacity="0.6"/>
+  <path d="M56 372 A200 200 0 0 1 456 372" fill="none" stroke="#e8413c" stroke-width="20"/>
+  <path d="M76 372 A180 180 0 0 1 436 372" fill="none" stroke="#f28c28" stroke-width="20"/>
+  <path d="M96 372 A160 160 0 0 1 416 372" fill="none" stroke="#f5d33b" stroke-width="20"/>
+  <path d="M116 372 A140 140 0 0 1 396 372" fill="none" stroke="#4cba5a" stroke-width="20"/>
+  <path d="M136 372 A120 120 0 0 1 376 372" fill="none" stroke="#3d8ee0" stroke-width="20"/>
+  <path d="M156 372 A100 100 0 0 1 356 372" fill="none" stroke="#3f4fb0" stroke-width="20"/>
+  <path d="M176 372 A80 80 0 0 1 336 372" fill="none" stroke="#9050c8" stroke-width="20"/>
+  <g fill="#ffd479">
+    <ellipse cx="256" cy="436" rx="38" ry="32"/>
+    <ellipse cx="206" cy="394" rx="15" ry="19" transform="rotate(-20 206 394)"/>
+    <ellipse cx="238" cy="378" rx="15" ry="20"/>
+    <ellipse cx="274" cy="378" rx="15" ry="20"/>
+    <ellipse cx="306" cy="394" rx="15" ry="19" transform="rotate(20 306 394)"/>
+  </g>
+</svg>
